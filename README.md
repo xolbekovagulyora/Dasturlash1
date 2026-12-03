@@ -1,2 +1,2 @@
-# Dasturlash1
-Vazifa
+# Dasturlash fani
+## Vazifa 

@@ -5,9 +5,9 @@
 - mavzu2
 - mavzu3
 - mavzu4
-### amaliat
+### amaliy
 - 1
 - 2
--3
--4
--5 
+- 3
+- 4
+- 5 

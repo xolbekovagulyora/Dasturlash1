@@ -1,0 +1,2 @@
+# Dasturlash1
+Vazifa
